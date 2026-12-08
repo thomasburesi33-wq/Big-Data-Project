@@ -1,0 +1,60 @@
+26/12/08 19:10:24 INFO SparkContext: Running Spark version 4.3.0
+26/12/08 19:10:24 INFO SparkContext: OS info Linux, 7.0.0-29-generic, amd64
+26/12/08 19:10:24 INFO SparkContext: Java version 21.0.13.0.3+1-1-24.04.1-Ubuntu
+26/12/08 19:10:24 INFO ResourceUtils: ==============================================================
+26/12/08 19:10:24 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/08 19:10:24 INFO ResourceUtils: ==============================================================
+26/12/08 19:10:24 INFO SparkContext: Submitted application: bigdata-silver
+26/12/08 19:10:24 INFO SecurityManager: Changing view acls to: onyxia
+26/12/08 19:10:24 INFO SecurityManager: Changing modify acls to: onyxia
+26/12/08 19:10:24 INFO SecurityManager: Changing view acls groups to: onyxia
+26/12/08 19:10:24 INFO SecurityManager: Changing modify acls groups to: onyxia
+26/12/08 19:10:24 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: onyxia groups with view permissions: EMPTY; users with modify permissions: onyxia; groups with modify permissions: EMPTY; RPC SSL disabled
+26/12/08 19:10:25 INFO Utils: Successfully started service 'sparkDriver' on port 44019.
+26/12/08 19:10:25 INFO SparkEnv: Registering MapOutputTracker
+26/12/08 19:10:25 INFO SparkEnv: Registering BlockManagerMaster
+26/12/08 19:10:25 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/08 19:10:25 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/08 19:10:25 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/08 19:10:25 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-9eccbd23-cc57-4488-8527-7614a2aa2f7b
+26/12/08 19:10:25 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/08 19:10:25 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/12/08 19:10:25 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/12/08 19:10:26 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/08 19:10:26 INFO ResourceProfile: Limiting resource is cpu
+26/12/08 19:10:26 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/08 19:10:26 INFO SecurityManager: Changing view acls to: onyxia
+26/12/08 19:10:26 INFO SecurityManager: Changing modify acls to: onyxia
+26/12/08 19:10:26 INFO SecurityManager: Changing view acls groups to: onyxia
+26/12/08 19:10:26 INFO SecurityManager: Changing modify acls groups to: onyxia
+26/12/08 19:10:26 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: onyxia groups with view permissions: EMPTY; users with modify permissions: onyxia; groups with modify permissions: EMPTY; RPC SSL disabled
+26/12/08 19:10:26 INFO StreamingShuffleManager: Using StreamingShuffleManager
+26/12/08 19:10:26 INFO Executor: Starting executor ID driver on host vscode-pyspark-621041-0.vscode-pyspark-621041.user-n-rullaud-ece.svc.cluster.local
+26/12/08 19:10:26 INFO Executor: Running Spark version 4.3.0
+26/12/08 19:10:26 INFO Executor: OS info Linux, 7.0.0-29-generic, amd64
+26/12/08 19:10:26 INFO Executor: Java version 21.0.13.0.3+1-1-24.04.1-Ubuntu
+26/12/08 19:10:26 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): ''
+26/12/08 19:10:26 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@26936054 for default.
+26/12/08 19:10:26 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 37965.
+26/12/08 19:10:26 INFO NettyBlockTransferService: Server created on vscode-pyspark-621041-0.vscode-pyspark-621041.user-n-rullaud-ece.svc.cluster.local:37965
+26/12/08 19:10:26 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/08 19:10:26 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, vscode-pyspark-621041-0.vscode-pyspark-621041.user-n-rullaud-ece.svc.cluster.local, 37965, None)
+26/12/08 19:10:26 INFO BlockManagerMasterEndpoint: Registering block manager vscode-pyspark-621041-0.vscode-pyspark-621041.user-n-rullaud-ece.svc.cluster.local:37965 with 434.4 MiB RAM, BlockManagerId(driver, vscode-pyspark-621041-0.vscode-pyspark-621041.user-n-rullaud-ece.svc.cluster.local, 37965, None)
+26/12/08 19:10:26 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, vscode-pyspark-621041-0.vscode-pyspark-621041.user-n-rullaud-ece.svc.cluster.local, 37965, None)
+26/12/08 19:10:26 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, vscode-pyspark-621041-0.vscode-pyspark-621041.user-n-rullaud-ece.svc.cluster.local, 37965, None)
+========================================================================
+namespace=user-n-rullaud-ece  2026-12-08 19:10:31  spark=4.3.0  master=local[*]
+entrée : s3a://user-n-rullaud-ece/bronze/ecommerce_retail_transactions_raw.csv
+sortie : s3a://user-n-rullaud-ece/silver
+lignes brutes : 12180
+R1 doublons exacts supprimés : 180
+R2 formats de date convertis : {'99-99-9999': 2454, '9999-99-99': 2452, '99/99/9999': 2393, '9999/99/99': 2362, '99 AAA 9999': 2339}
+   dates non convertibles : 0
+R3 Country réécrit vers le libellé canonique : 8991 lignes ; non mappées : 0
+R4 Payment_Method réécrit : 8337 lignes ; non mappées : 0
+R5 Quantity <= 0 écartées : 186
+R6 Shipping_City manquante (gardée, drapeau) : 491
+R7 Discount_Percent manquant (gardé, drapeau) : 709
+R8 Customer_Rating manquant (gardé NULL) : 5968
+lignes silver écrites : 11814  (contrôle : 12180 - 180 - 186 = 11814)
+durée : 47.5 s
