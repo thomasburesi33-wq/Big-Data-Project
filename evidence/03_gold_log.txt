@@ -1,0 +1,122 @@
+26/12/08 19:13:43 INFO SparkContext: Running Spark version 4.3.0
+26/12/08 19:13:43 INFO SparkContext: OS info Linux, 7.0.0-29-generic, amd64
+26/12/08 19:13:43 INFO SparkContext: Java version 21.0.13.0.3+1-1-24.04.1-Ubuntu
+26/12/08 19:13:43 INFO ResourceUtils: ==============================================================
+26/12/08 19:13:43 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/08 19:13:43 INFO ResourceUtils: ==============================================================
+26/12/08 19:13:43 INFO SparkContext: Submitted application: bigdata-gold
+26/12/08 19:13:43 INFO SecurityManager: Changing view acls to: onyxia
+26/12/08 19:13:43 INFO SecurityManager: Changing modify acls to: onyxia
+26/12/08 19:13:43 INFO SecurityManager: Changing view acls groups to: onyxia
+26/12/08 19:13:43 INFO SecurityManager: Changing modify acls groups to: onyxia
+26/12/08 19:13:43 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: onyxia groups with view permissions: EMPTY; users with modify permissions: onyxia; groups with modify permissions: EMPTY; RPC SSL disabled
+26/12/08 19:13:43 INFO Utils: Successfully started service 'sparkDriver' on port 42231.
+26/12/08 19:13:43 INFO SparkEnv: Registering MapOutputTracker
+26/12/08 19:13:43 INFO SparkEnv: Registering BlockManagerMaster
+26/12/08 19:13:43 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/08 19:13:43 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/08 19:13:44 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/08 19:13:44 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-33b7354f-efeb-4721-bcb2-6baf66ac4f0d
+26/12/08 19:13:44 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/08 19:13:44 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/12/08 19:13:44 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/12/08 19:13:44 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/08 19:13:44 INFO ResourceProfile: Limiting resource is cpu
+26/12/08 19:13:44 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/08 19:13:44 INFO SecurityManager: Changing view acls to: onyxia
+26/12/08 19:13:44 INFO SecurityManager: Changing modify acls to: onyxia
+26/12/08 19:13:44 INFO SecurityManager: Changing view acls groups to: onyxia
+26/12/08 19:13:44 INFO SecurityManager: Changing modify acls groups to: onyxia
+26/12/08 19:13:44 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: onyxia groups with view permissions: EMPTY; users with modify permissions: onyxia; groups with modify permissions: EMPTY; RPC SSL disabled
+26/12/08 19:13:44 INFO StreamingShuffleManager: Using StreamingShuffleManager
+26/12/08 19:13:45 INFO Executor: Starting executor ID driver on host vscode-pyspark-621041-0.vscode-pyspark-621041.user-n-rullaud-ece.svc.cluster.local
+26/12/08 19:13:45 INFO Executor: Running Spark version 4.3.0
+26/12/08 19:13:45 INFO Executor: OS info Linux, 7.0.0-29-generic, amd64
+26/12/08 19:13:45 INFO Executor: Java version 21.0.13.0.3+1-1-24.04.1-Ubuntu
+26/12/08 19:13:45 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): ''
+26/12/08 19:13:45 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@63e350ef for default.
+26/12/08 19:13:45 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 34165.
+26/12/08 19:13:45 INFO NettyBlockTransferService: Server created on vscode-pyspark-621041-0.vscode-pyspark-621041.user-n-rullaud-ece.svc.cluster.local:34165
+26/12/08 19:13:45 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/08 19:13:45 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, vscode-pyspark-621041-0.vscode-pyspark-621041.user-n-rullaud-ece.svc.cluster.local, 34165, None)
+26/12/08 19:13:45 INFO BlockManagerMasterEndpoint: Registering block manager vscode-pyspark-621041-0.vscode-pyspark-621041.user-n-rullaud-ece.svc.cluster.local:34165 with 434.4 MiB RAM, BlockManagerId(driver, vscode-pyspark-621041-0.vscode-pyspark-621041.user-n-rullaud-ece.svc.cluster.local, 34165, None)
+26/12/08 19:13:45 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, vscode-pyspark-621041-0.vscode-pyspark-621041.user-n-rullaud-ece.svc.cluster.local, 34165, None)
+26/12/08 19:13:45 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, vscode-pyspark-621041-0.vscode-pyspark-621041.user-n-rullaud-ece.svc.cluster.local, 34165, None)
+========================================================================
+namespace=user-n-rullaud-ece  2026-12-08 19:13:50  spark=4.3.0
+
+== country_ranking ==
++--------------------+----------------+---------------------+----+
+|country             |delivered_orders|delivered_revenue_usd|rank|
++--------------------+----------------+---------------------+----+
+|Germany             |965             |113487.05            |1   |
+|United Kingdom      |956             |114556.17            |2   |
+|United Arab Emirates|935             |118320.78            |3   |
+|United States       |919             |107284.09            |4   |
+|India               |916             |111215.66            |5   |
+|Canada              |901             |107643.78            |6   |
+|Australia           |880             |97826.68             |7   |
++--------------------+----------------+---------------------+----+
+
+
+== raw_label_ranking ==
++-----------------+----------------+---------------------+----+
+|country_raw_label|delivered_orders|delivered_revenue_usd|rank|
++-----------------+----------------+---------------------+----+
+|india            |328             |41881.34             |1   |
+|germany          |325             |37846.76             |2   |
+|DE               |324             |36337.62             |3   |
+|uae              |323             |41478.56             |4   |
+|Germany          |316             |39302.67             |5   |
+|canada           |315             |37971.81             |6   |
+|australia        |314             |36082.13             |7   |
+|UAE              |312             |38549.5              |8   |
+|IN               |308             |36389.98             |9   |
+|Australia        |307             |33466.88             |10  |
+|U.A.E            |300             |38292.72             |11  |
+|CA               |294             |34145.76             |12  |
+|Canada           |292             |35526.21             |13  |
+|India            |280             |32944.34             |14  |
+|AU               |259             |28277.67             |15  |
+|uk               |247             |27679.52             |16  |
+|United Kingdom   |246             |26670.75             |17  |
+|U.K.             |233             |30057.62             |18  |
+|UK               |230             |30148.28             |19  |
+|USA              |204             |20923.15             |20  |
+|United States    |186             |23856.14             |21  |
+|usa              |185             |22292.99             |22  |
+|US               |178             |21484.46             |23  |
+|U.S.A            |166             |18727.35             |24  |
++-----------------+----------------+---------------------+----+
+
+
+== city_ranking ==
++-----------------+----------------+---------------------+----+
+|shipping_city    |delivered_orders|delivered_revenue_usd|rank|
++-----------------+----------------+---------------------+----+
+|Abu Dhabi        |465             |61919.69             |1   |
+|Dubai            |424             |51919.11             |2   |
+|Hamburg          |339             |41227.81             |3   |
+|Melbourne        |316             |36498.92             |4   |
+|Munich           |314             |35594.93             |5   |
+|Manchester       |310             |32771.09             |6   |
+|Birmingham       |306             |37871.44             |7   |
+|London           |298             |37384.21             |8   |
+|Toronto          |297             |36766.78             |9   |
+|Montreal         |292             |33860.08             |10  |
+|Brisbane         |286             |32689.49             |11  |
+|Berlin           |280             |32686.31             |12  |
+|(ville manquante)|272             |33613.75             |13  |
+|Vancouver        |262             |31023.26             |14  |
+|Sydney           |249             |24723.27             |15  |
+|Hyderabad        |245             |26845.29             |16  |
+|New York         |239             |27277.5              |17  |
+|Chicago          |230             |30411.79             |18  |
+|Bengaluru        |218             |30867.74             |19  |
+|Delhi            |209             |22030.12             |20  |
+|Los Angeles      |208             |24146.27             |21  |
+|Mumbai           |208             |27843.76             |22  |
+|Houston          |205             |20361.6              |23  |
++-----------------+----------------+---------------------+----+
+
+durée : 34.9 s
