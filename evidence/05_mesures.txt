@@ -1,0 +1,5 @@
+]633;E;date;dfa52881-86b6-4e01-9006-920342093521]633;CWed Dec  9 01:11:12 PM UTC 2026
+namespace: user-n-rullaud-ece
+DuckDB (CSV brut -> classement pays) : real 0m0.489s
+Spark  (gold seul, silver deja fait) : real 0m49.908s
+Spark silver : 47.5 s ; Spark gold : 34.9 s (logs 02/03)
