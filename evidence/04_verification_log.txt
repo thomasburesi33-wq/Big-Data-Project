@@ -1,0 +1,11 @@
+========================================================================
+namespace=user-n-rullaud-ece  2026-12-09 13:04:33  duckdb=2.0.1
+pays                    duckdb   spark  identique
+Germany                    965     965  True
+United Kingdom             956     956  True
+United Arab Emirates       935     935  True
+United States              919     919  True
+India                      916     916  True
+Canada                     901     901  True
+Australia                  880     880  True
+RÉSULTAT : OK - les deux moteurs donnent les mêmes chiffres
