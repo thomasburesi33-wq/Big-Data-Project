@@ -61,9 +61,8 @@ python src/bronze/profile_raw.py #profilage du brut avec DuckDB
 
 ./src/run_spark.sh src/gold/build_gold.py #gold -> classements pays / libellés bruts / villes
 
-# vérification indépendante avec DuckDB
 aws s3 cp --recursive s3://$LAB_BUCKET_NAME/gold/country_ranking /tmp/gold_country
-python src/verification/verify_duckdb.py data/ecommerce_retail_transactions_raw.csv /tmp/gold_country
+python src/verification/verify_duckdb.py data/ecommerce_retail_transactions_raw.csv /tmp/gold_country # vérification indépendante avec DuckDB
 
 aws s3 ls --recursive s3://$LAB_BUCKET_NAME/ #contenu du bucket
 
