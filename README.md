@@ -46,6 +46,7 @@ gold/country_ranking/, gold/raw_label_ranking/, gold/city_ranking/ -> classement
 
 
 **Reproduction**
+
 Toutes les commandes se lancent depuis la racine du dépôt, dans le terminal du service VSCode-PySpark.
 
 git clone https://github.com/thomasburesi33-wq/Big-Data-Project.git 
